@@ -1,4 +1,4 @@
-# 🔗 Linked List Algorithms
+# 🔗 Linked List Algorithms !
 
 This repository contains clean and efficient implementations of **classic Linked List algorithms** in both **Java** and **Python**.  
 Each algorithm is written with clarity, following best coding practices for competitive programming and interview preparation.  
